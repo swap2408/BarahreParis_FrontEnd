@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.add-new-button {
+      padding: 10px;
+  border: none;
+  background-color: #5c8f9a;
+  color: white;
+     border-radius: 6px;
+  cursor: pointer;
+  @apply bg-blue-500 text-white px-4 py-2 rounded mb-4;
+}
